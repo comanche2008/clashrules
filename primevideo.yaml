@@ -10,3 +10,5 @@ payload:
   - DOMAIN,fls-na.amazon.com
   - DOMAIN,avodmp4s3ww-a.akamaihd.net
   - DOMAIN-KEYWORD,avoddashs
+  # Amazon 主站
+  - DOMAIN-SUFFIX,amazon.com
